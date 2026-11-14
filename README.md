@@ -148,3 +148,17 @@ Diese Website wurde erstellt für Sport in Bickenbach und kann frei verwendet un
 - `sportcoach-bickenbach.de`
 - `sport-bickenbach.de`
 - `integration-sport-bickenbach.de`
+
+
+## Version 4.6 (November 2026)
+
+- Neue Bildergalerie für das öffentliche Training der ukrainischen Fußballnationalmannschaft (drei lokal gespeicherte Fotos).
+- Favicon auf allen HTML-Seiten und SC-Logo in der Navigation (favicon.ico, PNG-Dateien und assets/images/sc-logo.png).
+- Der Programmtitel "Sport integriert Hessen" ist im allgemeinen Abschnitt der Startseite zur Sportjugend Hessen verlinkt.
+- Unter "Impulse für die Vereinsarbeit": Kick-off "Vereint geht’s besser!" (26.04.2027), SPORTLAND HESSEN bewegt mit Unterlinks, ViiAS, Kindeswohl-Video und Kontaktseite zum Kinderschutz.
+- Vorschau für das Kindeswohl-Video nun **lokal gespeicherte PNG-Datei**, die mit hochgeladen werden muss. Erst beim Klick wird der YouTube-Player geladen.
+- Bereits in 4.5 erledigte Korrekturen (Sportarten, BuT, getrennte Weltkindertage, Vereinsfotos etc.) bleiben erhalten.
+
+**GitHub:** Nicht die ZIP selbst hochladen, sondern ihren Inhalt entpacken und die Verzeichnisstruktur erhalten. Für ein Update von Version 4.5 genügt die ZIP mit den geänderten Dateien. Für eine Neuinstallation die vollständige ZIP verwenden.
+
+**Noch zu klären:** Einige älteren Veranstaltungsbilder aus 2024 und das Bild zum inaktiven Hallenfußball werden noch über static.wixstatic.com geladen; Originale sind im vorhandenen Archiv nicht enthalten. Diese Bilder bei Gelegenheit lokal sichern. Die Hinweise zum YouTube-Datenschutz sind redaktionell ergänzt, aber keine juristische Prüfung.

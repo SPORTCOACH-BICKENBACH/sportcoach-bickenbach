@@ -333,3 +333,30 @@ a { color: var(--red); }
 .club-info-card h3 { margin-top: 0; }
 .club-info-card p { font-size: 1rem; }
 .event-large > a > img { width: 100%; height: auto; max-height: 1050px; object-fit: contain; background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 8px; }
+
+/* Logo, identisch mit dem Favicon */
+.brand-logo { width:34px; height:34px; flex:0 0 34px; object-fit:contain; border-radius:10px; }
+
+/* Ukraine-Galerie: Fotos unverzerrt, Gruppenfoto über volle Breite */
+.gallery-national { grid-template-columns:repeat(2,minmax(0,1fr)); align-items:start; }
+.gallery-national img { height:auto; max-height:none; object-fit:contain; }
+.gallery-national img:last-child { grid-column:1/-1; width:100%; }
+@media (max-width: 760px) {
+ .gallery-national { grid-template-columns:1fr; }
+ .gallery-national img:last-child { grid-column:auto; }
+}
+
+/* Ergänzungen zu Impulsen für Vereine */
+.impulse-group { margin: 0 0 40px; }
+.impulse-group > h3 { margin:0 0 16px; font-size:1.34rem; line-height:1.35; }
+.impulse-card { padding:23px 25px; margin:0 0 15px; background:#fff; border:1px solid var(--line); border-radius:16px; }
+.impulse-card h4 { margin:0 0 9px; font-size:1.13rem; line-height:1.4; }
+.impulse-card p { margin:0 0 12px; color:var(--muted); line-height:1.6; }
+.impulse-card a { font-weight:750; text-underline-offset:3px; }
+.impulse-feature { border-left:4px solid var(--red); }
+.impulse-meta { color:var(--red-dark); font-size:.88rem; font-weight:750; margin-bottom:9px; }
+.impulse-links { padding-left:20px; margin:12px 0 14px; }
+.impulse-links li { margin:8px 0; }
+.impulse-main-link { display:inline-block; margin-top:3px; }
+.impulse-group .video-article { margin:0 0 20px; }
+.impulse-resource { margin-top:18px; }

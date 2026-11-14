@@ -6,13 +6,17 @@
   <title>Vereine | Sport in Bickenbach</title>
   <meta name="description" content="Sport in Bickenbach – Informationen, Sportangebote und Unterstützung im Rahmen von Sport integriert Hessen.">
   <link rel="stylesheet" href="styles.css">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+  <link rel="shortcut icon" href="favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
 </head>
 <body data-page="vereine">
 
 <nav class="navbar">
   <div class="container nav-inner">
     <a class="brand" href="index.html">
-      <span class="brand-mark">S</span>
+      <img class="brand-logo" src="assets/images/sc-logo.png" width="34" height="34" alt="">
       <span>SPORT IN BICKENBACH</span>
     </a>
     <button class="menu-button" type="button" aria-label="Menü öffnen" onclick="document.body.classList.toggle('menu-open')">☰</button>
@@ -103,19 +107,57 @@
     <div class="section-heading">
       <h2 id="impulse-heading">Impulse für die Vereinsarbeit</h2>
     </div>
+    <div class="impulse-group" id="aktuelle-impulse">
+      <h3>Aktuelle Veranstaltungen &amp; Möglichkeiten</h3>
+      <article class="impulse-card impulse-feature">
+        <div class="impulse-meta">Online-Veranstaltung · 26. April 2027 · 18:00–19:30 Uhr</div>
+        <h4>Vereint geht’s besser! – Aktiv und Fit leben</h4>
+        <p>Der Hessische Turnverband stellt ein Projekt vor, in dem Sportvereine und Kommunen gemeinsam Bewegungsangebote für ältere oder bisher wenig aktive Menschen entwickeln können.</p>
+        <a href="https://www.sportlandhessenbewegt.de/aktuelles-termine-und-veranstaltungen/termine-und-veranstaltungen/digitale-kick-off-veranstaltungen-zum-projekt-vereint-gehts-besser-aktiv-und-fit-leben-1" target="_blank" rel="noopener noreferrer">Informationen &amp; Anmeldung →</a>
+      </article>
+    </div>
+
+    <div class="impulse-group">
+      <h3>Fördermöglichkeiten &amp; Anregungen</h3>
+      <article class="impulse-card">
+        <h4>SPORTLAND HESSEN bewegt</h4>
+        <p>Das hessische Landesprogramm bietet Sportvereinen Informationen, Fördermöglichkeiten und Anregungen für neue Sport- und Bewegungsangebote.</p>
+        <ul class="impulse-links">
+          <li><a href="https://www.sportlandhessenbewegt.de/bewegungsfoerderung/foerdermoeglichkeiten" target="_blank" rel="noopener noreferrer">Förderdatenbank</a> – passende Programme recherchieren</li>
+          <li><a href="https://www.sportlandhessenbewegt.de/bewegungsfoerderung/projektdatenbanken-modellvorhaben" target="_blank" rel="noopener noreferrer">Projekte &amp; Praxisbeispiele</a> – Anregungen für eigene Ideen</li>
+          <li><a href="https://www.sportlandhessenbewegt.de/bewegungsfoerderung/bewegungssettings/bewegungssetting-sportvereine" target="_blank" rel="noopener noreferrer">Informationen für Sportvereine</a></li>
+        </ul>
+        <a class="impulse-main-link" href="https://www.sportlandhessenbewegt.de/" target="_blank" rel="noopener noreferrer">Zur Plattform SPORTLAND HESSEN bewegt →</a>
+      </article>
+      <article class="impulse-card">
+        <h4>ViiAS – Inklusion im Sport</h4>
+        <p>Das regionale Projekt informiert über inklusive Sportangebote, Praxisbeispiele und Aktionen in Darmstadt und im Landkreis Darmstadt-Dieburg.</p>
+        <a href="https://viias.de/neuigkeiten_und_aktionen" target="_blank" rel="noopener noreferrer">Neuigkeiten &amp; Aktionen von ViiAS →</a>
+      </article>
+    </div>
+
+    <div class="impulse-group">
+      <h3>Videos &amp; Praxiswissen</h3>
     <article class="lead-card video-article">
       <h3>Was macht eine Ansprechperson Kindeswohl im Sportverein?</h3>
       <p>Ein Video der Sportjugend Hessen.</p>
       <div id="kindeswohl-video" class="video-preview" data-video-id="bN9GFM7Z3WQ">
-        <img class="video-poster" src="assets/images/kindeswohl-vorschaubild.svg" alt="Gestaltete Vorschau zum Video: Kindeswohl im Sportverein" width="1280" height="720">
+        <img class="video-poster" src="assets/images/kindeswohl-vorschaubild.png" alt="Vorschaubild zum Video Kindeswohl im Sportverein der Sportjugend Hessen" width="1280" height="720">
         <button type="button" id="kindeswohl-video-start" class="video-preview-action" aria-label="Video der Sportjugend Hessen hier abspielen; erst nach Zustimmung wird YouTube geladen">
           <span class="video-preview-play" aria-hidden="true">▶</span>
-          <span class="video-preview-label">Video abspielen</span>
+          <span class="video-preview-label">Hier abspielen</span>
         </button>
       </div>
       <p class="video-privacy-note">Beim Klick auf „Video abspielen“ wird YouTube eingebunden. Dabei können Daten an Google übertragen werden. <a href="datenschutz.html">Datenschutzhinweise</a></p>
       <p class="video-source"><a href="https://www.youtube.com/watch?v=bN9GFM7Z3WQ" target="_blank" rel="noopener noreferrer">Video auf YouTube öffnen</a></p>
     </article>
+    <article class="impulse-card impulse-resource">
+      <h4>Kinder- und Jugendschutz im Sportverein</h4>
+      <p>Regionale Ansprechpersonen, Beratungsstellen und Hilfen zum Kinder- und Jugendschutz – unter anderem vom Sportkreis Darmstadt-Dieburg und der Sportjugend Hessen.</p>
+      <a href="https://kinder-und-jugendschutz-im-sport.de/ansprechpersonen" target="_blank" rel="noopener noreferrer">Ansprechpersonen &amp; Beratungsstellen →</a>
+    </article>
+    </div>
+
     <article class="lead-card club-info-card">
       <h3>Bildungs- und Teilhabepaket (BuT)</h3>
       <p>Mit dem Bildungs- und Teilhabepaket können anspruchsberechtigte Kinder und Jugendliche unter 18 Jahren finanzielle Unterstützung für Vereinsbeiträge und sportliche Aktivitäten erhalten. Vereine können Familien darauf aufmerksam machen und bei Bedarf eine Mitgliedsbescheinigung ausfüllen.</p>
