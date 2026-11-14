@@ -305,3 +305,31 @@ a { color: var(--red); }
 .supporter-card img { width:auto; max-width:100%; height:190px; object-fit:contain; background:transparent; border:1px solid #e4e4e4; border-radius:2px; padding:0; box-shadow:none; }
 .partner-simple { margin-top:52px; }
 .partner-simple a { border:0; padding:18px 0; border-bottom:1px solid var(--line); border-radius:0; background:transparent; }
+
+/* Kleine BuT-Informationskästen passend zu bestehenden Hinweisen */
+.notice-info { margin-top: 14px; }
+.notice-info-content { display: flex; flex-direction: column; gap: 9px; min-width: 0; }
+.notice-info-content span { line-height: 1.55; }
+.notice-info-content a { color: var(--red-dark); text-underline-offset: 2px; }
+.notice-info-content .notice-fineprint { font-size: .86rem; }
+
+/* Video-Vorschau: kein externer Request vor dem Klick */
+.video-article { padding: 4px 0 14px; }
+.video-article h3 { margin: 0 0 8px; }
+.video-article > p { margin: 8px 0 16px; }
+.video-preview { width: 100%; aspect-ratio: 16/9; position: relative; overflow: hidden; background: #161b20; border-radius: 15px; }
+.video-poster { display: block; width: 100%; height: 100%; object-fit: cover; }
+.video-preview::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 35%, rgba(0,0,0,.28)); pointer-events: none; }
+.video-preview:has(iframe)::after { display: none; }
+.video-preview-action { position: absolute; inset: 0; z-index: 1; border: 0; background: transparent; cursor: pointer; color: white; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 15px; font: inherit; }
+.video-preview-play { display: grid; place-items: center; width: 80px; height: 57px; background: #e43f33; border-radius: 17px; color: white; font-size: 27px; padding-left: 5px; box-shadow: 0 10px 35px rgba(0,0,0,.28); transition: transform .15s ease, background .15s ease; }
+.video-preview-action:hover .video-preview-play, .video-preview-action:focus-visible .video-preview-play { transform: scale(1.07); background: #fa493b; }
+.video-preview-action:focus-visible { outline: 4px solid #fff; outline-offset: -8px; }
+.video-preview-label { font-size: .94rem; font-weight: 750; padding: 7px 14px; background: rgba(12,14,19,.69); border-radius: 99px; }
+.video-player { position: absolute; inset: 0; display: block; width: 100%; height: 100%; border: 0; z-index: 2; }
+.video-privacy-note { font-size: .85rem; line-height: 1.5; color: var(--muted); margin: 11px 0 !important; }
+.video-source { font-size: .91rem; margin-top: 10px !important; }
+.club-info-card { margin-top: 32px; }
+.club-info-card h3 { margin-top: 0; }
+.club-info-card p { font-size: 1rem; }
+.event-large > a > img { width: 100%; height: auto; max-height: 1050px; object-fit: contain; background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 8px; }

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="Kindeswohl im Sportverein – Video der Sportjugend Hessen">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#12191f"/><stop offset="1" stop-color="#293038"/></linearGradient><linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ea4736"/><stop offset="1" stop-color="#a82427"/></linearGradient><pattern id="grid" width="72" height="72" patternUnits="userSpaceOnUse"><path d="M72 0H0V72" fill="none" stroke="#ffffff" stroke-width="1" opacity=".045"/></pattern></defs>
+<rect width="1280" height="720" fill="url(#bg)"/><rect width="1280" height="720" fill="url(#grid)"/>
+<path d="M860 0H1280V720H1010Z" fill="#ffffff" opacity=".045"/><circle cx="1120" cy="110" r="250" fill="#fff" opacity=".025"/>
+<rect x="62" y="54" width="216" height="8" rx="4" fill="#ec4839"/><text x="62" y="123" font-family="Arial,Helvetica,sans-serif" font-size="26" font-weight="700" letter-spacing="3" fill="#f5f5f5">SPORTJUGEND HESSEN</text>
+<text x="62" y="252" font-family="Arial,Helvetica,sans-serif" font-size="73" font-weight="700" fill="white">KINDESWOHL</text>
+<text x="62" y="331" font-family="Arial,Helvetica,sans-serif" font-size="73" font-weight="700" fill="white">IM SPORTVEREIN</text>
+<text x="64" y="395" font-family="Arial,Helvetica,sans-serif" font-size="30" fill="#d9dee1">Was macht eine Ansprechperson?</text>
+<path d="M88 530 C120 450 234 443 283 530" fill="none" stroke="#f9fafb" stroke-width="19" stroke-linecap="round"/>
+<circle cx="188" cy="451" r="39" fill="#f9fafb"/>
+<path d="M290 568 C324 502 404 504 441 568" fill="none" stroke="#ec4839" stroke-width="15" stroke-linecap="round"/>
+<circle cx="365" cy="491" r="27" fill="#ec4839"/>
+<path d="M469 568 C501 502 581 504 616 568" fill="none" stroke="#f9fafb" opacity=".52" stroke-width="15" stroke-linecap="round"/>
+<circle cx="543" cy="490" r="27" fill="#f9fafb" opacity=".52"/>
+<path d="M907 212 L1104 277 L1104 487 L907 557 L710 487 L710 277 Z" fill="url(#panel)" opacity=".93"/>
+<path d="M907 274 L1031 315 L1031 449 L907 492 L783 449 L783 315 Z" fill="none" stroke="white" stroke-width="13" opacity=".88"/>
+<path d="M866 391 L894 421 L955 353" fill="none" stroke="white" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="62" y="652" fill="#c1c8cd" font-family="Arial,Helvetica,sans-serif" font-size="24">Impulse für die Vereinsarbeit</text>
+</svg>
