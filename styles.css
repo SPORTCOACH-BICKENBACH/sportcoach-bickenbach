@@ -360,3 +360,53 @@ a { color: var(--red); }
 .impulse-main-link { display:inline-block; margin-top:3px; }
 .impulse-group .video-article { margin:0 0 20px; }
 .impulse-resource { margin-top:18px; }
+
+
+/* v4.7: Sportarten-Hierarchie und sportartbezogene Termine */
+.sports-group-title { margin: 26px 0 17px; color: var(--ink); font-size: 1.18rem; font-weight: 800; }
+.sports-group-title:first-of-type { margin-top: 0; }
+.sports-group-note { color: var(--muted); margin: -6px 0 18px; font-size: .97rem; }
+.sport-card .sport-title-link { color: var(--ink); text-decoration: none; font-size: inherit; font-weight: 850; display: inline-flex; align-items: center; gap: 7px; }
+.sport-card .sport-title-link:hover, .sport-card .sport-title-link:focus-visible { color: var(--red-dark); text-decoration: underline; text-underline-offset: 4px; }
+.sport-title-arrow { font-size: .78em; color: var(--red); }
+.event-topic-link { border: 1px solid var(--line); border-left: 4px solid var(--red); background: white; padding: 20px 24px; border-radius: 14px; margin: 0 0 34px; }
+.event-topic-link strong { display: block; margin-bottom: 5px; }
+.event-topic-link p { margin: 0; color: var(--muted); }
+.event-topic-link a { font-weight: 800; }
+.sport-detail-hero { padding: 68px 0 62px; background: linear-gradient(135deg, #fff, #fbf4f4); border-bottom: 1px solid var(--line); }
+.sport-detail-hero h1 { margin: 5px 0 14px; font-size: clamp(2.8rem, 6vw, 4.6rem); line-height: 1.05; letter-spacing: -.04em; }
+.sport-detail-hero p { max-width: 710px; color: var(--muted); font-size: 1.17rem; }
+.sport-breadcrumb { color: var(--muted); font-size: .92rem; margin: 0 0 25px; }
+.sport-breadcrumb a { color: var(--muted); }
+.sport-detail-lead { max-width: 870px; }
+.sport-local-card { background: white; border: 1px solid var(--line); border-left: 4px solid var(--red); border-radius: 16px; padding: 28px; max-width: 920px; }
+.sport-local-card h3 { font-size: 1.55rem; margin: 5px 0 8px; }
+.sport-local-card p { margin: 8px 0 12px; }
+.sport-local-links { display: flex; flex-wrap: wrap; gap: 10px 22px; margin-top: 18px; }
+.sport-local-links a { font-weight: 750; }
+.sport-detail-section-heading { margin: 0 0 28px; }
+.sport-detail-section-heading h2 { font-size: clamp(1.75rem, 3vw, 2.45rem); margin: 0 0 7px; line-height: 1.15; }
+.sport-detail-section-heading p { color: var(--muted); margin: 0; }
+.sport-timeline { position: relative; list-style: none; padding: 0 0 0 30px; margin: 10px 0 0 4px; max-width: 950px; }
+.sport-timeline::before { content: ''; position: absolute; top: 14px; bottom: 12px; left: 6px; width: 2px; background: #d6dde2; }
+.sport-timeline > li { position: relative; margin: 0 0 22px; }
+.sport-timeline > li::before { content: ''; position: absolute; top: 28px; left: -31px; width: 13px; height: 13px; border-radius: 50%; background: var(--red); box-shadow: 0 0 0 4px white; }
+.timeline-card { background: white; border: 1px solid var(--line); border-radius: 16px; padding: 24px 26px; }
+.timeline-card h3 { font-size: 1.35rem; line-height: 1.28; margin: 8px 0 10px; }
+.timeline-card p { margin: 9px 0 12px; }
+.timeline-meta { font-size: .84rem; color: var(--muted); font-weight: 700; letter-spacing: .015em; }
+.timeline-meta time { color: var(--red-dark); }
+.timeline-card a { font-weight: 750; text-underline-offset: 3px; }
+.timeline-image { max-width: 620px; width: 100%; max-height: 540px; object-fit: contain; background: #f6f7f8; border: 1px solid var(--line); border-radius: 10px; margin: 15px 0 12px; }
+.timeline-check { color: var(--muted); font-size: .88rem; }
+.sport-timeline-summary { margin-top: 28px; border-top: 1px solid var(--line); padding-top: 30px; }
+.sport-timeline-summary h3 { font-size: 1.35rem; }
+/* CSS-Fallback: SC bleibt sichtbar, auch wenn die bisherige Logodatei auf GitHub fehlt. */
+.brand > img.brand-logo { display: none; }
+.brand::before { content: 'SC'; display: grid; place-items: center; flex: 0 0 34px; width: 34px; height: 34px; border-radius: 10px; background: #d00000; color: #fff; font-size: 14px; line-height: 1; letter-spacing: -.04em; font-weight: 900; }
+@media (max-width: 760px) {
+ .sport-detail-hero { padding: 44px 0; }
+ .sport-local-card, .timeline-card { padding: 20px; }
+ .sport-timeline { padding-left: 25px; }
+ .sport-timeline > li::before { left: -26px; }
+}
