@@ -436,3 +436,12 @@ a { color: var(--red); }
 .status.inactive { color:#a31d26; background:#f9e7e8; }
 @media (max-width:1000px){ .audience-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } .company-steps { grid-template-columns:1fr; } }
 @media (max-width:760px){ .audience-grid, .topic-link-grid, .company-onboarding { grid-template-columns:1fr; } .company-hero { padding:54px 0; } .company-step { padding:22px; } .topic-link-grid { gap:8px; } }
+
+/* Version 5.1 – Jump & Pump winter notice and relocated swimming retrospect */
+.pumptrack-season-card { max-width:860px; padding:28px; border:1px solid var(--line); border-left:5px solid var(--red); border-radius:17px; background:#fff; }
+.pumptrack-season-card h3 { margin:13px 0 11px; font-size:clamp(1.45rem,3vw,2rem); line-height:1.18; }
+.pumptrack-season-card p { margin:10px 0; }
+.pumptrack-season-card .sport-local-links { margin-top:23px; }
+.pumptrack-season-card .timeline-check { margin-top:18px; }
+.swim-excursion-card { max-width:760px; }
+@media (max-width:760px) { .pumptrack-season-card { padding:21px; } }
