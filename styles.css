@@ -410,3 +410,29 @@ a { color: var(--red); }
  .sport-timeline { padding-left: 25px; }
  .sport-timeline > li::before { left: -26px; }
 }
+
+/* Version 5.0 – vier Zielgruppen, Unternehmen, sportartspezifische Termine */
+.audience-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.audience-card { min-width: 0; }
+.topic-link-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 10px; margin-top: 20px; }
+.topic-link-grid a { display:flex; justify-content:space-between; align-items:center; gap:8px; padding: 14px 16px; border: 1px solid var(--line); border-radius: 12px; background:#fff; color:var(--ink); text-decoration:none; }
+.topic-link-grid a:hover,.topic-link-grid a:focus-visible { color:var(--red-dark); border-color:#dbabb0; background:#fff7f7; }
+.topic-link-grid span { color:var(--red); }
+.company-hero { padding: 76px 0; background:radial-gradient(circle at 85% 20%,rgba(178,31,40,.12),transparent 30%),linear-gradient(135deg,#fff,#f8f9fa); border-bottom:1px solid var(--line); }
+.company-hero h1 { font-size:clamp(2.6rem,6vw,4.7rem); max-width:860px; line-height:1.04; letter-spacing:-.04em; margin:14px 0 22px; }
+.company-hero .hero-lead { max-width:770px; }
+.company-steps { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:18px; }
+.company-step { background:#fff; border:1px solid var(--line); border-radius:18px; padding:28px; min-width:0; }
+.company-step-num { color:var(--red); font-size:.84rem; font-weight:850; letter-spacing:.13em; }
+.company-step h3 { margin:13px 0 9px; font-size:1.22rem; line-height:1.35; }
+.company-step p { margin:0; color:var(--muted); }
+.company-note { margin-top:24px; }
+.company-onboarding { display:grid; grid-template-columns:1.25fr .75fr; align-items:center; gap:30px; }
+.company-link-card { border:1px solid var(--line); border-left:4px solid var(--red); background:#fff; padding:26px; border-radius:15px; }
+.company-link-card strong,.company-link-card a { display:block; }
+.company-link-card a { margin:5px 0; font-weight:800; }
+.company-link-card p { color:var(--muted); font-size:.93rem; margin-bottom:0; }
+.company-onboarding .button { margin-top:14px; }
+.status.inactive { color:#a31d26; background:#f9e7e8; }
+@media (max-width:1000px){ .audience-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } .company-steps { grid-template-columns:1fr; } }
+@media (max-width:760px){ .audience-grid, .topic-link-grid, .company-onboarding { grid-template-columns:1fr; } .company-hero { padding:54px 0; } .company-step { padding:22px; } .topic-link-grid { gap:8px; } }
