@@ -465,3 +465,77 @@ a { color: var(--red); }
 .gallery-kartbahn { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 1000px; align-items: start; }
 .gallery-kartbahn img { height: auto; max-height: none; object-fit: contain; }
 @media (max-width: 760px) { .gallery-kartbahn { grid-template-columns: 1fr; } }
+
+
+/* v5.6: Übersetzungshilfe – klar und sichtbar außerhalb des Hamburger-Menüs */
+.nav-inner { flex-wrap:nowrap; }
+.translate-link { display:inline-flex; align-items:center; justify-content:center; flex:0 0 auto; gap:5px; background:#fff3f4; color:#941922; border:1px solid #e6b9bc; font-size:.86rem; font-weight:800; border-radius:999px; padding:9px 13px; line-height:1.22; text-decoration:none; white-space:nowrap; }
+.translate-link:hover, .translate-link:focus-visible { background:#b21f28; color:#fff; }
+.navbar .container:not(.nav-inner) { display:flex; flex-wrap:wrap; align-items:center; gap:12px; min-height:72px; }
+.navbar .container:not(.nav-inner) > .translate-link { margin-left:auto; }
+.nav-inner .nav-links { order:1; }
+.nav-inner .menu-button { order:2; }
+.nav-inner .translate-link { order:3; }
+@media (max-width: 760px) {
+  .nav-inner { flex-wrap:wrap; gap:8px; padding-top:9px; padding-bottom:9px; }
+  .nav-inner .brand { min-width:0; flex:1 1 auto; }
+  .nav-inner .menu-button { flex:0 0 auto; margin-left:6px; }
+  .nav-inner .translate-link { flex:1 1 100%; text-align:center; font-size:.9rem; padding:9px 12px; }
+  .nav-inner .nav-links { order:4; top:103px; z-index:200; }
+  .navbar .container:not(.nav-inner) > .translate-link { margin:0 0 9px 0; width:100%; }
+  .navbar .container:not(.nav-inner) { padding-top:7px; }
+}
+/* Grafikfreier, einheitlicher Partnerbereich – Original-Logos können später an diesen Plätzen eingesetzt werden. */
+.partner-logo-strip { background:#fff; padding:29px 0 24px; border-top:1px solid #e2e6ea; }
+.partner-logo-strip .partner-strip-title { font-weight:850; color:#505963; font-size:.74rem; text-transform:uppercase; letter-spacing:.13em; margin:0 0 18px; text-align:center; }
+.partner-logo-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:15px; max-width:860px; margin:auto; align-items:stretch; }
+.partner-logo-link { display:flex; min-height:90px; flex-direction:column; justify-content:center; align-items:center; text-decoration:none; text-align:center; background:#fff; border:1px solid #e4e5e8; border-radius:14px; padding:15px; gap:6px; color:#1e2833; }
+.partner-logo-link:hover { border-color:#c63c44; }
+.partner-logo-link strong { font-size:clamp(.89rem,1.3vw,1.11rem); line-height:1.2; }
+.partner-logo-link small { color:#687179; font-size:.72rem; }
+.partner-logo-strip img.official-logo { max-width:100%; max-height:72px; width:auto; height:auto; object-fit:contain; }
+@media (max-width:600px) {.partner-logo-grid { grid-template-columns:1fr; gap:9px; }.partner-logo-link { min-height:60px; }}
+.find-more-sports { padding:19px 24px; margin:24px 0 4px; background:#fff; border-left:4px solid #b21f28; border-radius:10px; }
+.find-more-sports p { margin:0; }
+/* Translation landing page */
+.translation-hero { padding:45px 0 35px; background:linear-gradient(125deg,#fff,#fbf2f2); border-bottom:1px solid #eee; }
+.translation-hero h1 { font-size:clamp(2rem,4vw,3.55rem); letter-spacing:-.03em; line-height:1.07; margin:7px 0 18px; }
+.translation-hero p { margin:7px 0; font-size:1.05rem; }
+.translation-contact { padding:20px; border:1px solid #e8bec0; background:#fff; border-radius:16px; margin:25px 0 8px; }
+.translation-contact .button { margin:10px 0 0; width:auto; }
+.translation-main { padding:38px 0 70px; }
+.translation-main details { background:#fff; border:1px solid #e3e5e7; border-radius:16px; margin:12px 0; overflow:hidden; }
+.translation-main summary { cursor:pointer; padding:20px 20px; font-size:1.05rem; font-weight:850; display:flex; align-items:center; justify-content:space-between; gap:12px; }
+.translation-main details[open] summary { border-bottom:1px solid #e3e5e7; color:#a51e26; }
+.translation-main summary::-webkit-details-marker { display:none; }
+.browser-brand { display:inline-flex; align-items:center; gap:12px; }
+.browser-mark { display:inline-grid; width:38px; height:38px; place-items:center; color:#fff; border-radius:11px; font-size:1rem; font-weight:900; flex:none; }
+.browser-body { padding:22px; }
+.browser-device { display:inline-block; padding:4px 10px; border:1px solid #dee2e6; border-radius:99px; font-size:.82rem; margin-bottom:12px; color:#5f6872; }
+.browser-content { display:grid; grid-template-columns:minmax(0,1fr) minmax(160px,360px); gap:26px; align-items:start; }
+.browser-content ol { padding-left:22px; margin:6px 0; }
+.browser-content li { margin-bottom:13px; }
+.browser-diagram-link { display:block; border:1px solid #e3e4e6; border-radius:15px; overflow:hidden; background:#f7f8fa; }
+.browser-diagram-link img { display:block; width:100%; height:auto; }
+.translation-overview { display:block; width:min(100%,850px); height:auto; border:1px solid #e3e5e7; border-radius:14px; margin:22px auto 10px; }
+.translation-note { font-size:.88rem; color:#69717a; }
+.translation-cta { padding:21px; margin-top:28px; border-radius:15px; background:#f6f7f8; }
+.privacy-todo { border-left:4px solid #c33b42; background:#fff4f4; padding:12px 16px; border-radius:8px; }
+@media(max-width:780px) {.browser-content { grid-template-columns:1fr; }.browser-diagram-link { max-width:390px; margin:0 auto; }.translation-main { padding:23px 0 50px; }.translation-main summary { padding:16px; }.browser-body { padding:15px; }}
+/* Rechtstexte auch bei schmalen Displays ohne horizontales Scrollen */
+:root { --primary-color:#b21f28; --text-dark:#20262d; --light-bg:#f5f6f7; }
+@media (max-width: 760px) {
+  .datenschutz-content, .impressum-content { max-width:100%; padding:24px 18px !important; margin:23px auto !important; overflow-wrap:anywhere; }
+  .datenschutz-content ul { margin-left:12px !important; padding-left:19px; }
+}
+
+.browser-mark img { width:34px; height:34px; object-fit:contain; }
+/* Tablet: auch zwischen 760–1050 px bleibt der Übersetzungslink immer erreichbar. */
+@media (min-width:761px) and (max-width:1080px) {
+  .navbar .nav-inner { flex-wrap:wrap; gap:9px; padding-top:9px; padding-bottom:9px; }
+  .navbar .nav-inner .brand { flex:1 1 auto; }
+  .navbar .nav-inner .menu-button { display:block; margin-left:auto; }
+  .navbar .nav-inner .nav-links { display:none; position:absolute; left:14px; right:14px; top:103px; z-index:210; flex-direction:column; padding:10px; background:#fff; border:1px solid var(--line); border-radius:14px; box-shadow:var(--shadow); }
+  .menu-open .navbar .nav-inner .nav-links { display:flex; }
+  .navbar .nav-inner .translate-link { flex:1 1 100%; }
+}
